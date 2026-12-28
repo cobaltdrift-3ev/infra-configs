@@ -1,0 +1,13 @@
+# Rotate the app's stdout log if it is written to a file instead of the journal.
+# With StandardOutput=journal this file is unnecessary.
+
+/srv/app/logs/*.log {
+    daily
+    rotate 14
+    missingok
+    notifempty
+    compress
+    delaycompress
+    copytruncate
+    su app app
+}
