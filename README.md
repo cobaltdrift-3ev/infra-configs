@@ -6,6 +6,7 @@ as-is: read the comments, change the names, then deploy.
 | Path | What |
 | --- | --- |
 | `nginx/reverse-proxy.conf` | TLS termination + proxy headers for a single upstream |
+| `nginx/websocket.conf` | WebSocket upgrade with a long idle timeout |
 | `docker/compose-postgres.yml` | Postgres with a healthcheck and a persistent volume |
 | `docker/compose-redis.yml` | Redis with password, LRU ceiling and AOF persistence |
 | `systemd/app.service` | Hardened unit for a statically linked Go binary |
